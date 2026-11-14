@@ -93,7 +93,7 @@ class AF_Alt_Text_Manager
 
 		$ai_button = sprintf(
 			'<div class="af-featured-img-ai-wrap" style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #e2e8f0;">
-				<button type="button" class="button button-secondary button-small af-ai-alt-featured-btn" data-attachment-id="%d" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 5px; color: #0284c7; border-color: #0284c7;">
+				<button type="button" class="button button-secondary button-small af-ai-alt-featured-btn" data-attachment-id="%d" style="display: flex; align-items: center; justify-content: center; gap: 5px; color: #0284c7; border-color: #0284c7;">
 					<span class="dashicons dashicons-superhero" aria-hidden="true" style="font-size: 15px; width: 15px; height: 15px;"></span>
 					%s
 				</button>
