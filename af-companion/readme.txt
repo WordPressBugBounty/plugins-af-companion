@@ -2,8 +2,8 @@
 Contributors: afthemes
 Tags: publishing, website health, health, alt text, ai alt text
 Requires at least: 6.0
-Tested up to: 7.1
-Stable tag: 3.3.2
+Tested up to: 7.2
+Stable tag: 3.3.3
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
